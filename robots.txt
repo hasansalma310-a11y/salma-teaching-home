@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hasansalma310-a11y.github.io/salma-teaching-home/sitemap.xml
